@@ -15,9 +15,9 @@ mkdir -p ~/.config/fish ~/.config/ghostty
 
 Repassar configs
 ```
-ln -sf ~/dotFiles/config.fish   ~/.config/fish/config.fish
-ln -sf ~/dotFiles/starship.toml ~/.config/starship.toml
-ln -sf ~/dotFiles/Ghostty       ~/.config/ghostty/config
+cp ~/dotFiles/config.fish   ~/.config/fish/config.fish
+cp ~/dotFiles/starship.toml ~/.config/starship.toml
+cp ~/dotFiles/Ghostty       ~/.config/ghostty/config
 ```
 
 Usar o fish
